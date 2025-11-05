@@ -1,0 +1,19 @@
+<!-- includes per il calendario, quelli commentati sembrano essere inutili, non li ho tolti così nel caso troviamo
+qualche problema possiamo reintegrarli subito senza andare a cercare quali fossero -->
+
+<!-- da jspf <script src="js/jquery-3.4.1.min.js"></script>-->
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/knockout/3.4.2/knockout-min.js"></script> -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/litepicker/dist/js/main.js" ></script> -->
+<!-- da jspf  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script> -->
+<!-- <script src="js/jquery-ui.min.js"></script> -->
+<!-- <script src="js/jquery.ajax-cross-origin.min.js"></script> -->
+<script src="js/moment.min.js"></script>
+<!-- <script src="js/it.js"></script> -->
+<!-- da jspf <script src="js/bootstrap.min.js"></script> -->
+<script src="js/fullcalendar.js"></script>
+<script src="js/locale-all.js"></script>
+<!-- <script src="js/bootstrap-datetimepicker.min.js"></script> -->
+<!--  da jspf <link rel="stylesheet" href="css/bootstrap.min.css">-->
+<!-- <link rel="stylesheet" href="css/bootstrap-datetimepicker.min.css"> -->
+<link rel="stylesheet" href="css/fullcalendar.min.css">
+<!-- <link rel="stylesheet" media="print" href="css/fullcalendar.print.min.css"> -->

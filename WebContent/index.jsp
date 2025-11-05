@@ -1,0 +1,14 @@
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+    pageEncoding="ISO-8859-1"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Test</title>
+</head>
+<body>
+<h1>Test</h1><br>
+<a href="LoginStudent.jsp">Login Studenti</a><br>
+<a href="LoginAmministratore.jsp">Login Admin</a><br>
+</body>
+</html>

@@ -1,0 +1,100 @@
+.scrollable-panel {
+	max-height: calc(100vh - 250px);;
+	overflow: auto;
+}
+
+.container-centered {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -moz-transform: translateX(-50%) translateY(-50%);
+    -webkit-transform: translateX(-50%) translateY(-50%);
+    transform: translateX(-50%) translateY(-50%);
+}
+
+.btn-space-top-bottom {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.right-space {
+	padding-right: 5%;
+}
+
+.left-space {
+	padding-left: 5%;
+}
+
+.wrap-band {
+	width: 100%;
+	position: relative;
+}
+
+.left,.right {
+	height: 100%;
+	bottom: 0px;
+	position: fixed;
+	background-color: #f6f5ee;
+}
+
+.left {
+	left: 0;
+}
+
+.right {
+	right: 0;	
+}
+
+@media (min-width: 1024px){
+	.left, .right {
+		width: 15%;
+	}
+	
+	.center-band {
+		margin-left: 15%;
+		margin-right: 15%;
+	}
+}
+
+@media (min-width: 750px) and (max-width: 1023px){
+	.left, .right {
+		width: 10%;
+	}
+	
+	.center-band {
+		margin-left: 10%;
+		margin-right: 10%;
+	}
+}
+
+@media (min-width: 600px) and (max-width: 749px){
+	.left, .right {
+		width: 5%;
+	}
+	
+	.center-band {
+		margin-left: 5%;
+		margin-right: 5%;
+	}
+}
+
+@media (max-width: 599px){
+	.left, .right {
+		width: 0%;
+	}
+	
+	.center-band {
+		margin-left: 0%;
+		margin-right: 0%;
+	}
+}
+
+@media ( max-width: 992px){
+	.foot {
+		font-size:13px;
+	}
+}	
+
+/*.btn-primary{
+	background-color: #fffff0 !important;
+}*/

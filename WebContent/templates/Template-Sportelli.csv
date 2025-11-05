@@ -1,0 +1,3 @@
+sep=,
+Titolo,Data-ora inizio,Data-ora fine,Stato,Professore (Matricola_Cognome Nome),Materia,Target,
+titolo,gg/MM/aaaa hh:mm,gg/MM/aaaa hh:mm,attivo/disattivo,N°_cognome nome,materia,Biennio/Triennio/Quinte,
